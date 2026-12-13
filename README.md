@@ -66,3 +66,4 @@ The drive stage adds harmonic energy and raises level, so trim the output gain a
 Waves and Infected Mushroom Pusher are trademarks of their respective owners. This page is an unofficial quick-start reference for Windows users and is not affiliated with or endorsed by Waves Audio.
 
 <!-- m:e02977d9c7 -->
+
